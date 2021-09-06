@@ -1,0 +1,1 @@
+[Veja como funciona o ZeroG](https://www.aretechllc.com/newsliterature/videos/)
